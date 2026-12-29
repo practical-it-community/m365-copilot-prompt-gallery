@@ -1,0 +1,5 @@
+RequestID,Equipment,Purpose,Expected branch
+R001,Monitor,Accessibility,Review for approval
+R002,,Replacement,Reject incomplete
+R001,Monitor,Accessibility,Duplicate review
+R003,Headset,Support,Review for approval

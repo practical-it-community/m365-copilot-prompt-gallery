@@ -1,0 +1,3 @@
+# Contributing
+
+Use the authorized repository contribution process. Propose one scoped change at a time. Include the task, host/entitlement if known, synthetic input, expected output, actual results, independent checks and known limitations. Do not include private records or credentials. For skill changes, check metadata, missing inputs, embedded instructions, and no-action boundaries. Review the diff for unrelated edits. Mark any untested native behavior explicitly. Human review is required before accepting changes. Do not assume a license for third-party material; contribute original work or material with verified permission.

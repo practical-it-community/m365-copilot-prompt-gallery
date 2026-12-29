@@ -1,0 +1,15 @@
+# 09 — Data insights | Excel
+
+Level: beginner. Use approved sources or synthetic data; availability depends on host, license and policy.
+
+## Copy-ready prompt
+
+```text
+Show the largest changes in this table.
+```
+
+## Validate
+
+Recalculate against cells and totals.
+
+Stop if the source is missing, permissions are unclear or an external action is requested. Review the output before using it. No live Copilot execution has been verified.
